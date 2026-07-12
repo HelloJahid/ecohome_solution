@@ -1,0 +1,23 @@
+Smart Home Automation Tips for Energy Savings
+
+Home automation turns one-time decisions into permanent savings by removing the need to remember. Well-configured automations typically cut household electricity use by 10 to 15 percent.
+
+Scheduling and Triggers:
+- Schedule high-power appliances (dishwasher, washing machine, dryer, EV charger, pool pump) to start automatically during off-peak pricing windows, typically overnight between 10 PM and 6 AM
+- If you have solar panels, create automations that trigger flexible loads when solar production exceeds household consumption, maximizing self-consumption of free solar energy
+- Use occupancy sensors to switch off lights and reduce HVAC output in empty rooms. Lighting automation alone can save 10 percent of lighting energy
+
+Smart Plugs and Phantom Load Elimination:
+- Phantom (standby) loads from entertainment systems, chargers, and small appliances can account for 5 to 10 percent of household electricity
+- Put entertainment centers, gaming consoles, and office equipment on smart power strips that cut power completely when devices are idle or on a schedule
+- Automate "away" and "sleep" scenes that turn off all non-essential circuits with a single trigger
+
+Smart Thermostat Automations:
+- Enable geofencing so heating and cooling automatically set back when the last person leaves and recover before arrival
+- Link your thermostat to local weather forecasts: on days forecast to be sunny and hot, pre-cool the house in the morning while prices are low and solar output is climbing
+- Use humidity-aware cooling: dehumidified air feels cooler, allowing higher setpoints at equal comfort
+
+Monitoring and Alerts:
+- Install real-time energy monitoring to identify your largest loads. You cannot optimize what you do not measure
+- Set alerts for abnormal consumption patterns, which often reveal failing appliances or equipment accidentally left running
+- Review weekly consumption reports and adjust automation schedules seasonally as daylight hours and pricing periods shift

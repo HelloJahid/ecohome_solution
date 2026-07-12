@@ -1,0 +1,24 @@
+Renewable Energy Integration and Solar Maximization
+
+For homes with rooftop solar, the key economic principle is simple: every kilowatt-hour of solar you consume directly is worth more than one you export, because retail import rates exceed feed-in or export credits in most markets.
+
+Maximizing Solar Self-Consumption:
+- Solar generation follows a bell curve, ramping up from about 7 AM, peaking between 11 AM and 2 PM, and falling to zero by early evening
+- Shift flexible loads (dishwasher, laundry, EV charging, water heating, pool pumps) into the 9 AM to 4 PM window to consume solar power directly instead of buying grid electricity later
+- A typical 6 kW residential system generates 25 to 35 kWh on a sunny day, 15 to 20 kWh under partial cloud, and 5 to 10 kWh on overcast or rainy days. Check the weather forecast to plan which days can carry heavy flexible loads
+- On high solar days, pre-cool or pre-heat your home during midday using free solar power, reducing evening HVAC demand when the sun is down and prices are high
+
+EV Charging with Solar:
+- If your vehicle is home during the day, charging between 10 AM and 3 PM on sunny days uses maximum solar power at zero marginal cost
+- If the vehicle is away during the day, overnight off-peak charging is the next best option
+- Many EV chargers support solar-aware charging modes that modulate charging power to match excess solar production in real time
+
+Weather-Aware Planning:
+- Solar irradiance above roughly 600 W/m2 indicates strong generation; below 200 W/m2 output is minimal
+- Cloudy and rainy days reduce solar output by 60 to 90 percent. On those days, revert to off-peak grid scheduling for flexible loads
+- Panel efficiency drops slightly in extreme heat (about 0.4 percent per degree C above 25C), so cool sunny spring days often out-produce hot summer days per hour of sunshine
+
+System Health:
+- Clean panels once or twice a year; soiling losses commonly reach 5 percent
+- Monitor daily generation and compare against weather-adjusted expectations to catch inverter faults or shading issues early
+- Trim vegetation that shades panels: even partial shading of one panel can disproportionately reduce string output

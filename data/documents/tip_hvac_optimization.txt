@@ -1,0 +1,24 @@
+HVAC Optimization Strategies for Smart Homes
+
+Heating, ventilation, and air conditioning typically account for 40 to 50 percent of a home's total energy consumption, making HVAC optimization the single highest-impact area for energy savings.
+
+Thermostat Setpoint Strategy:
+- Set your thermostat to 68F (20C) in winter and 78F (26C) in summer for the best balance of comfort and efficiency
+- Every degree of adjustment saves roughly 3 percent on heating or cooling energy
+- During electricity price spikes, pre-cool your home 2 to 3 degrees below your target before the peak window begins, then let the temperature drift up through the expensive hours. This shifts consumption to cheaper periods without sacrificing comfort
+- When the house is empty, set back the thermostat by 7 to 10 degrees. Doing this for 8 hours a day can cut annual heating and cooling costs by up to 10 percent
+
+Peak Price Response:
+- When electricity prices spike in the afternoon or early evening, raise the cooling setpoint by 2 to 4 degrees rather than switching the system off entirely. A complete shutdown forces an expensive recovery run later
+- Combine setpoint increases with ceiling fans, which allow a 4 degree higher setpoint at equal comfort for a fraction of the energy
+- Close blinds and curtains on sun-facing windows during peak afternoon hours to reduce solar heat gain by up to 30 percent
+
+Maintenance for Efficiency:
+- Replace or clean air filters every 1 to 3 months. A clogged filter can increase energy consumption by 5 to 15 percent
+- Have refrigerant levels and coil cleanliness checked annually. Dirty condenser coils can raise cooling energy use by 20 percent
+- Seal and insulate ductwork. Leaky ducts waste 20 to 30 percent of conditioned air in typical homes
+
+Zoning and Scheduling:
+- Use smart vents or zone dampers to condition only occupied rooms
+- Program temperature schedules around your actual occupancy patterns rather than running a single setpoint all day
+- Heat pumps are most efficient in mild conditions. In moderate climates, run heat pumps during midday when outdoor temperatures peak and solar generation is high

@@ -1,0 +1,25 @@
+Energy Storage Optimization for Home Batteries
+
+A home battery converts solar timing problems into savings: it stores midday solar surplus for evening use and buys cheap overnight energy to offset expensive peak consumption. Typical residential batteries range from 10 to 15 kWh of usable capacity.
+
+Charge and Discharge Strategy:
+- Charge the battery from solar surplus during the 9 AM to 3 PM generation window
+- Discharge during the evening peak price window (typically 4 PM to 9 PM) when grid electricity is most expensive. This peak-shaving is where batteries earn most of their value
+- On days with poor solar forecasts, pre-charge the battery from the grid during overnight off-peak hours (rates often 50 to 70 percent below peak) so stored cheap energy can cover the next day's peak window
+- Reserve 15 to 20 percent of capacity for backup if outage protection matters to you; set the reserve floor in your battery management system
+
+Time-of-Use Arbitrage:
+- The savings from battery arbitrage equal the spread between the price you charge at and the price you avoid at discharge. With off-peak rates near $0.08 per kWh and super-peak rates near $0.30 per kWh, each full daily cycle of a 13 kWh battery can save roughly $2.50 to $3.00 per day
+- Prioritize discharging during super-peak hours first, then regular peak hours
+- Avoid discharging the battery for overnight base loads that could be served by cheap off-peak grid power; save the stored energy for expensive hours
+
+Battery Health and Longevity:
+- Lithium batteries last longest when cycled between roughly 10 and 90 percent state of charge rather than repeatedly hitting 0 or 100 percent
+- Expect 4,000 to 6,000 cycles (10 to 15 years of daily cycling) from a quality lithium iron phosphate battery
+- High temperatures accelerate degradation: install batteries in shaded, ventilated locations, ideally between 10C and 30C
+- One full cycle per day is the economic sweet spot; multiple daily cycles accelerate wear faster than the additional arbitrage usually justifies
+
+Sizing and Coordination:
+- Size the battery to cover your typical evening peak consumption (usually 8 to 14 kWh between 4 PM and 10 PM)
+- Coordinate battery discharge with smart load scheduling: it is cheaper to move a dishwasher run to midday solar than to store energy for it
+- If you own an EV, treat it as a flexible load, not competition: charge the EV from midday solar or overnight off-peak power, and let the home battery focus on covering the evening peak

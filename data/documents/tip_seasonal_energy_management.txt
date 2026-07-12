@@ -1,0 +1,27 @@
+Seasonal Energy Management Guide
+
+Energy consumption patterns shift dramatically across seasons, and optimization strategies should shift with them. Reviewing your automation schedules at each season change captures savings that static settings miss.
+
+Summer Strategy:
+- Cooling dominates summer bills. Set the thermostat to 78F (26C) when home, higher when away
+- Pre-cool the house during late morning when solar generation is strong and grid prices are moderate, then coast through the 4 PM to 9 PM peak price window
+- Run heat-producing appliances (oven, dryer, dishwasher) in the early morning or late evening to avoid adding to cooling load during the hottest hours
+- Solar generation peaks in summer with long days: shift as much flexible load as possible into daylight hours
+- Use ceiling fans (costing about 1 cent per hour) instead of lowering the AC setpoint
+
+Winter Strategy:
+- Heating dominates winter consumption. Set the thermostat to 68F (20C) when home and awake, 60 to 65F when sleeping or away
+- Solar days are shorter and weaker: expect 40 to 60 percent less generation than summer, and plan flexible loads for the compressed 9 AM to 3 PM solar window
+- Open blinds on south-facing windows during sunny winter days for free passive solar heating; close them at dusk to retain heat
+- Reverse ceiling fans to run clockwise at low speed, pushing warm air down from the ceiling
+- Seal drafts before winter: weatherstripping doors and windows can cut heating costs by 10 to 20 percent
+
+Spring and Autumn (Shoulder Seasons):
+- Mild temperatures mean HVAC can often be off entirely. Use natural ventilation on days between 60F and 75F
+- Shoulder seasons combine moderate consumption with strong solar production, often producing net-export days. This is the best time to run energy-intensive discretionary tasks
+- Schedule annual HVAC maintenance in spring and autumn, before the systems face peak-season stress
+
+Year-Round Habits:
+- Recalibrate automation schedules when clocks change; pricing periods and occupancy patterns shift with daylight saving time
+- Compare each month's consumption with the same month last year to spot degradation or drift
+- Water heating is a year-round load: a timer or heat-pump water heater saves in every season
